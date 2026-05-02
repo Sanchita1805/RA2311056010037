@@ -1,0 +1,22 @@
+{
+  "name": "priority-inbox",
+  "version": "1.0.0",
+  "description": "Priority inbox for campus notifications",
+  "type": "module",
+  "main": "src/priority-inbox.js",
+  "scripts": {
+    "start": "node src/priority-inbox.js",
+    "test": "node src/priority-inbox.test.js",
+    "dev": "node --watch src/priority-inbox.js"
+  },
+  "keywords": [
+    "notifications",
+    "priority",
+    "inbox"
+  ],
+  "author": "Sanchita Maharana",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
